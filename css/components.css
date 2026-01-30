@@ -1,0 +1,178 @@
+header#header .container_2 .searchBox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+header#header .container_2 .inputBox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px;
+    background-color: var(--color-gray-2);
+}
+
+header#header .container_2 .input {
+    width: 40px;
+    height: 40px;
+    font-size: 10px;
+    color: var(--color-white);
+    background-color: var(--color-gray-2);
+}
+
+main .hero .container .btn {
+    width: 150px;
+    height: 50px;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-gray-1);
+    background-color: var(--color-cyan-1);
+    transition: 0.3s ease-in-out;
+}
+
+main .hero .container .btn:hover {
+    width: 180px;
+    height: 60px;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--bg);
+}
+
+/* Secção Destaques - Nova versão */
+.destaques {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.destaques .container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.destaques-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Cada Card */
+.destaque-card {
+    position: relative;
+    height: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+
+.destaque-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Overlay escuro */
+.card-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(16,48,81,0.3) 0%, rgba(16,48,81,0.85) 100%);
+    z-index: 1;
+}
+
+/* Conteúdo do card */
+.card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    color: white;
+    text-align: left;
+    z-index: 2;
+}
+
+.card-content h5 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.card-content p {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    opacity: 0.95;
+}
+
+.btn-card {
+    background-color: var(--primaria, #00d4ff);
+    color: #0f1e38;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-card:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsivo */
+@media (max-width: 992px) {
+    .destaques-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .destaque-card {
+        height: 420px;
+    }
+    
+    .card-content {
+        padding: 30px;
+    }
+    
+    .card-content h5 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 576px) {
+    .destaques {
+        padding: 60px 15px;
+    }
+    
+    .card-content {
+        padding: 25px;
+        text-align: center;
+    }
+    
+    .card-content h5 {
+        font-size: 24px;
+    }
+    
+    .card-content p {
+        font-size: 15px;
+    }
+}
+
+#promocoe .container2 {
+    background-image: url('../assets/img/produto/asset 1.jpeg');
+    background-image: url('../assets/img/produto/asset 2.jpeg');
+    background-image: url('../assets/img/produto/asset 3.jpeg');
+    background-image: url('../assets/img/produto/asset 4.jpeg');
+}

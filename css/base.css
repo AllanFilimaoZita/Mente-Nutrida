@@ -1,0 +1,76 @@
+/* Global Fonts */
+@font-face {
+    font-family: "DM Sans";
+    src: url("../assets/fonts/DMSans-Regular.woff2") format("woff2"),
+         url("../assets/fonts/DMSans-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Global Colors */
+:root {
+    --color-dark-1: #181712;
+    --color-gray-1: #333333;
+    --color-gray-2: #444444;
+    --color-black: #000000;
+    --color-gray-3: #69727D;
+    --color-green-1: #0B6900;
+    --color-blue-light-1: #6EC1E4;
+    --color-purple-1: #816F98;
+    --color-red-dark-1: #9B2602;
+    --color-navy-1: #131C2C;
+    --color-navy-2: #131D33;
+    --color-navy-3: #131E33;
+    --color-gray-4: #CDCDCD;
+    --color-purple-light: #CFC8D8;
+    --color-red-1: #D9534F;
+    --color-blue-dark-1: #16344D;
+    --color-gray-5: #DFDFDF;
+    --color-gray-6: #E0E0E0;
+    --color-purple-soft: #E9E6ED;
+    --color-gray-7: #F9F9F9;
+    --color-white: #FFFFFF;
+    --color-navy-strong: #1C3040;
+    --color-gray-dark: #1E1E1E;
+    --color-cyan-1: #21BAD9;
+    --color-cyan-2: #22B9D9;
+    --color-darkblue: #131D33;
+    --color-gray-deep: #2D2D2D;
+    --color-cyan-3: #16344D;
+    --color-gray-8: #54595F;
+    --color-black-2: #020101;
+    --color-gray-9: #EDEDED;
+
+
+    --fonte-principal: 'DM Sans', sans-serif;
+    --texto: var(--color-gray-1);
+    --bg: var(--color-white);
+    --primaria: var(--color-blue-dark-1);
+    --secundaria: var(--color-cyan-1);
+}
+
+/* Reset Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background: var(--bg);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
